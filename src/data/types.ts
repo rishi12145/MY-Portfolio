@@ -148,4 +148,5 @@ export interface AchievementItem {
   period: string;
   category: "Publication" | "Award" | "Competitive Programming" | "Scholarship" | "Leadership";
   description: string;
+  highlights?: string[];
 }

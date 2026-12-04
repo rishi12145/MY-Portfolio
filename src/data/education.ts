@@ -52,11 +52,16 @@ export const ACHIEVEMENTS: AchievementItem[] = [
   {
     id: "stockops-secretary",
     title: "Secretary, StockOps – Finance Club",
-    issuer: "IIIT Vadodara (Promoted from Joint Secretary)",
+    issuer: "IIIT Vadodara • Promoted from Joint Secretary",
     period: "Aug 2024 – Apr 2026",
     category: "Leadership",
     description:
-      "Promoted from Joint Secretary to Secretary; organized campus finance events (including Holotrade) and grew active club participation.",
+      "Promoted from Joint Secretary to Secretary to lead financial literacy initiatives, club operations, and student finance events at IIIT Vadodara.",
+    highlights: [
+      "Progressed from Joint Secretary to Secretary, taking ownership of club planning, team coordination, and event execution.",
+      "Organized campus finance events and market-oriented sessions (including Holotrade) to build practical financial and analytical engagement.",
+      "Coordinated workshops, peer learning activities, and cross-team student outreach to strengthen club participation.",
+    ],
   },
   {
     id: "welfare-committee",
@@ -65,6 +70,11 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     period: "Aug 2024 – Apr 2025",
     category: "Leadership",
     description:
-      "Coordinated campus-wide student welfare initiatives and institutional events at IIIT Vadodara.",
+      "Contributed as an active committee member supporting student welfare initiatives and institute-wide campus coordination at IIIT Vadodara.",
+    highlights: [
+      "Coordinated campus events, scheduling, and logistics alongside student representatives and organizing teams.",
+      "Served as an interface between students and event coordinators to help deliver smooth, well-structured campus programs.",
+      "Supported day-of operations, volunteer teamwork, and student engagement across institute activities.",
+    ],
   },
 ];
