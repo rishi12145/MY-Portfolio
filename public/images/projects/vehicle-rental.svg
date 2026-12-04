@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#03040a"/><stop offset="100%" stop-color="#0b1526"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="460" rx="18" fill="url(#grid)"/>
+  <text x="48" y="54" fill="#34d399" font-family="monospace" font-size="13" letter-spacing="2">VEHICLE RENTAL AGENCY • JAVA + MONGODB API</text>
+  <text x="48" y="78" fill="#94a3b8" font-family="sans-serif" font-size="14">Entity Modeling • Vehicles, Clients, Admins &amp; Rental Transactions</text>
+  <rect x="115" y="160" width="190" height="150" rx="12" fill="#090d1a" stroke="#34d399" stroke-opacity="0.5"/>
+  <rect x="365" y="160" width="190" height="150" rx="12" fill="#090d1a" stroke="#60a5fa" stroke-opacity="0.5"/>
+  <rect x="615" y="160" width="190" height="150" rx="12" fill="#090d1a" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <line x1="305" y1="235" x2="365" y2="235" stroke="#34d399" stroke-width="2"/>
+  <line x1="555" y1="235" x2="615" y2="235" stroke="#60a5fa" stroke-width="2"/>
+  <text x="152" y="220" fill="#6ee7b7" font-family="monospace" font-size="14">Java API</text>
+  <text x="142" y="250" fill="#94a3b8" font-family="monospace" font-size="12">Domain Models</text>
+  <text x="398" y="220" fill="#93c5fd" font-family="monospace" font-size="14">Rental Logic</text>
+  <text x="395" y="250" fill="#94a3b8" font-family="monospace" font-size="12">Client / Admin</text>
+  <text x="652" y="220" fill="#c4b5fd" font-family="monospace" font-size="14">MongoDB</text>
+  <text x="646" y="250" fill="#94a3b8" font-family="monospace" font-size="12">Document Store</text>
+</svg>

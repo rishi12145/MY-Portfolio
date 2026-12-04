@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#03050c"/><stop offset="100%" stop-color="#101329"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="460" rx="18" fill="url(#grid)"/>
+  <text x="48" y="54" fill="#a78bfa" font-family="monospace" font-size="13" letter-spacing="2">VAULTOFCODES • AI INTERNSHIP (LLM &amp; LANGCHAIN)</text>
+  <text x="48" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">50+ Users • 100+ Interactions • 80% Satisfaction • Context-Aware Workflows</text>
+  <rect x="90" y="145" width="210" height="170" rx="14" fill="#090d1a" stroke="#60a5fa" stroke-opacity="0.5"/>
+  <rect x="355" y="145" width="210" height="170" rx="14" fill="#090d1a" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <rect x="620" y="145" width="210" height="170" rx="14" fill="#090d1a" stroke="#34d399" stroke-opacity="0.5"/>
+  <line x1="300" y1="230" x2="355" y2="230" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="565" y1="230" x2="620" y2="230" stroke="#a78bfa" stroke-width="2"/>
+  <text x="122" y="218" fill="#93c5fd" font-family="monospace" font-size="14">User Prompt</text>
+  <text x="122" y="246" fill="#94a3b8" font-family="monospace" font-size="12">Q&amp;A / Summary</text>
+  <text x="386" y="218" fill="#c4b5fd" font-family="monospace" font-size="14">LangChain AI</text>
+  <text x="386" y="246" fill="#94a3b8" font-family="monospace" font-size="12">Agent Workflows</text>
+  <text x="652" y="218" fill="#6ee7b7" font-family="monospace" font-size="14">80% CSAT</text>
+  <text x="652" y="246" fill="#94a3b8" font-family="monospace" font-size="12">100+ Chats</text>
+</svg>

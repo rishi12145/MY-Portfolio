@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#03040a"/><stop offset="100%" stop-color="#140c1f"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="460" rx="18" fill="url(#grid)"/>
+  <circle cx="770" cy="100" r="160" fill="#fb7185" opacity="0.12"/>
+  <text x="48" y="54" fill="#fb7185" font-family="monospace" font-size="13" letter-spacing="2">AIRBNB LISTING PLATFORM • LIVE ON VERCEL</text>
+  <text x="48" y="78" fill="#94a3b8" font-family="sans-serif" font-size="14">React 19 • Vite • Photo Tour &amp; Lightbox • Interactive Booking State</text>
+  <rect x="90" y="135" width="430" height="230" rx="14" fill="#090d1a" stroke="#fb7185" stroke-opacity="0.45"/>
+  <rect x="115" y="162" width="180" height="176" rx="10" fill="#1e293b" fill-opacity="0.5"/>
+  <rect x="312" y="162" width="184" height="82" rx="10" fill="#1e293b" fill-opacity="0.4"/>
+  <rect x="312" y="256" width="184" height="82" rx="10" fill="#1e293b" fill-opacity="0.4"/>
+  <rect x="555" y="135" width="275" height="230" rx="14" fill="#090d1a" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <text x="580" y="178" fill="#fda4af" font-family="monospace" font-size="13">LIVE DEPLOYMENT</text>
+  <text x="580" y="220" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">React 19 + Vite</text>
+  <text x="580" y="256" fill="#94a3b8" font-family="monospace" font-size="12">• Accessible Lightbox</text>
+  <text x="580" y="280" fill="#94a3b8" font-family="monospace" font-size="12">• Keyboard Navigation</text>
+  <text x="580" y="304" fill="#94a3b8" font-family="monospace" font-size="12">• Calendar &amp; Reserve</text>
+</svg>

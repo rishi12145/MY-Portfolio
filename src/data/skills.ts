@@ -1,0 +1,68 @@
+import type { SkillGroup } from "./types";
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    id: "programming",
+    category: "Programming",
+    tagline: "Systems, algorithms, scripting & hardware description",
+    accentColor: "#60A5FA",
+    geometry: "octahedron",
+    skills: ["Python", "C++", "C", "JavaScript (ES6+)", "SQL", "Verilog HDL"],
+  },
+  {
+    id: "artificial-intelligence",
+    category: "Artificial Intelligence",
+    tagline: "Agentic workflows, RAG & context-aware LLM systems",
+    accentColor: "#8B5CF6",
+    geometry: "icosahedron",
+    skills: ["Generative AI", "AI Agents", "RAG", "LangChain", "LangGraph", "Prompt Engineering", "LLM-based Applications"],
+  },
+  {
+    id: "machine-learning",
+    category: "Machine Learning",
+    tagline: "Metric learning, classical features & statistical evaluation",
+    accentColor: "#38BDF8",
+    geometry: "dodecahedron",
+    skills: ["Scikit-learn", "NumPy", "Pandas", "Matplotlib", "PCA", "ROC-AUC & Thresholding"],
+  },
+  {
+    id: "computer-vision",
+    category: "Computer Vision",
+    tagline: "Image forensics, medical anomalies & feature descriptors",
+    accentColor: "#A78BFA",
+    geometry: "torusKnot",
+    skills: ["OpenCV", "Image Processing", "Splicing Detection", "Signature Verification", "HOG", "LBP", "SSIM Localization"],
+  },
+  {
+    id: "deep-learning",
+    category: "Deep Learning",
+    tagline: "CNNs, Vision Transformers & Siamese architectures",
+    accentColor: "#60A5FA",
+    geometry: "torus",
+    skills: ["PyTorch", "TensorFlow", "SegFormer-B2", "ResNet50 / DenseNet201", "EfficientNet-B0", "Siamese & Triplet Loss"],
+  },
+  {
+    id: "remote-sensing",
+    category: "Remote Sensing",
+    tagline: "Multi-temporal SAR coherence & automated hazard mapping",
+    accentColor: "#34D399",
+    geometry: "cone",
+    skills: ["Multi-Temporal InSAR", "Coherence & Cos/Sin Phase", "FCN-ResNet50 / ResUNet", "MTF-ResUNet", "Dice & IoU Segmentation", "Geological Reporting"],
+  },
+  {
+    id: "fullstack-security",
+    category: "Full-Stack & Security",
+    tagline: "Cloud-synced SPAs, real-time sockets & access control",
+    accentColor: "#818CF8",
+    geometry: "box",
+    skills: ["React 18", "Node.js", "Express.js", "PostgreSQL", "Supabase (RLS)", "MongoDB", "MySQL", "WebSockets", "REST APIs", "RBAC & JWT", "Static Analysis"],
+  },
+  {
+    id: "dev-tools",
+    category: "Development Tools",
+    tagline: "Version control, CI/CD, visualization & deployment",
+    accentColor: "#CBD5E1",
+    geometry: "cylinder",
+    skills: ["Git", "GitHub", "CI/CD", "Docker", "Postman", "Cloudflare Pages", "Vite", "Tailwind CSS", "D3.js", "Chart.js", "Recharts", "Framer Motion"],
+  },
+];

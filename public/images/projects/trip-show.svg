@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0D152B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="460" rx="18" fill="url(#grid)"/>
+  <circle cx="800" cy="80" r="180" fill="#818CF8" opacity="0.09"/>
+  <circle cx="140" cy="390" r="150" fill="#60A5FA" opacity="0.07"/>
+  <text x="48" y="54" fill="#818CF8" font-family="monospace" font-size="13" letter-spacing="2">TRIP & SHOW BOOKING ARCHITECTURE</text>
+  <text x="48" y="78" fill="#94A3B8" font-family="sans-serif" font-size="14">2,500+ Bookings • 1,800+ E-Tickets • Razorpay + Maps + Weather</text>
+  
+      <rect x="130" y="165" width="660" height="175" rx="14" fill="#0B1224" stroke="#818CF8" stroke-opacity="0.45"/>
+      <text x="170" y="218" fill="#F8FAFC" font-family="sans-serif" font-size="28" font-weight="700">2,500+ Bookings</text>
+      <text x="455" y="218" fill="#818CF8" font-family="sans-serif" font-size="28" font-weight="700">1,800+ E-Tickets</text>
+      <text x="170" y="278" fill="#94A3B8" font-family="monospace" font-size="13">Node.js • Express • MongoDB • Razorpay Sandbox • Maps • OpenWeather</text>
+    
+</svg>

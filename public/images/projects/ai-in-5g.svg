@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#03040a"/><stop offset="100%" stop-color="#0d1128"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="920" height="460" rx="18" fill="url(#grid)"/>
+  <circle cx="760" cy="110" r="170" fill="#8b5cf6" opacity="0.12"/>
+  <circle cx="200" cy="360" r="150" fill="#22d3ee" opacity="0.09"/>
+  <text x="48" y="54" fill="#22d3ee" font-family="monospace" font-size="13" letter-spacing="2">MULTI-AGENT DRL • 5G HETNET ENERGY OPTIMIZATION</text>
+  <text x="48" y="78" fill="#94a3b8" font-family="sans-serif" font-size="14">PyTorch 2.x • Gymnasium • Decentralized DQN Agents • Auto-SM1 Policy</text>
+  <rect x="95" y="135" width="240" height="210" rx="14" fill="#070b18" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text x="122" y="175" fill="#67e8f9" font-family="monospace" font-size="13">AUTO-SM1 POLICY</text>
+  <text x="122" y="226" fill="#f8fafc" font-family="sans-serif" font-size="36" font-weight="700">-25.05%</text>
+  <text x="122" y="254" fill="#94a3b8" font-family="monospace" font-size="12">ENERGY CONSUMPTION</text>
+  <text x="122" y="304" fill="#34d399" font-family="sans-serif" font-size="24" font-weight="700">0.00% Drop</text>
+  <circle cx="520" cy="240" r="76" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-width="2"/>
+  <circle cx="715" cy="185" r="46" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-width="1.6"/>
+  <circle cx="715" cy="300" r="46" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-width="1.6"/>
+  <line x1="596" y1="220" x2="669" y2="195" stroke="#67e8f9" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="596" y1="260" x2="669" y2="290" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="474" y="244" fill="#e2e8f0" font-family="monospace" font-size="13">DQN Agent</text>
+  <text x="688" y="189" fill="#67e8f9" font-family="monospace" font-size="12">BS Node 1</text>
+  <text x="688" y="304" fill="#93c5fd" font-family="monospace" font-size="12">BS Node N</text>
+</svg>
