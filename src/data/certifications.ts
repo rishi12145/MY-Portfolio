@@ -103,6 +103,19 @@ export const CERTIFICATES: CertificateItem[] = [
       "Full 8-page paper benchmarking ResNet50 (99.40%), InceptionV3 (96.20%), and DenseNet201 (99.42% accuracy, 0.99 AUC-ROC) on CASIA 2.0.",
   },
   {
+    id: "hybrid-signature-verification-paper-doc",
+    title: "A Hybrid Deep Learning Approach for Signature Verification",
+    issuer: "IIITV-ICD • A. Trivedi, R. Gopal, P. S. Reddy (5 Pages)",
+    issuedDate: "2025",
+    credentialId: "Handwritten Signature Forensics",
+    category: "paper",
+    categoryLabel: "Research Paper",
+    previewImage: "/certificates/hybrid-signature-verification-paper.png",
+    pdfUrl: "/certificates/hybrid-signature-verification-paper.pdf",
+    summary:
+      "5-page handwritten signature verification manuscript fusing EfficientNet-B0 with PCA-compressed HOG/LBP under Siamese Triplet Loss across 3,460 samples (81.54% Acc, 0.908 test ROC-AUC).",
+  },
+  {
     id: "iit-patna-insar-paper-doc",
     title: "IIT Patna Research Paper — Agentic SegFormer-B2",
     issuer: "Dept. of CSE, Indian Institute of Technology Patna (9 Pages)",
