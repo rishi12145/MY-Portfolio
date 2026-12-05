@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import {
+  Check,
   CheckCircle2,
+  Copy,
   ExternalLink,
   FileText,
   Github,
@@ -22,6 +24,7 @@ export function ContactSection() {
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
+  const [copiedEmail, setCopiedEmail] = useState(false);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -47,9 +50,34 @@ export function ContactSection() {
     }
   }
 
-  const mailtoHref = `mailto:${PROFILE.email}?subject=${encodeURIComponent(
-    subject || `Portfolio Inquiry from ${name || "Visitor"}`
-  )}&body=${encodeURIComponent(message)}`;
+  const formattedBody = [
+    message.trim(),
+    name.trim() || email.trim()
+      ? `\n\nFrom: ${name.trim() || "Portfolio Visitor"}${email.trim() ? ` (${email.trim()})` : ""}`
+      : "",
+  ]
+    .filter(Boolean)
+    .join("");
+
+  const gmailComposeHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    PROFILE.email
+  )}&su=${encodeURIComponent(
+    subject.trim() || `Portfolio Inquiry from ${name.trim() || "Visitor"}`
+  )}&body=${encodeURIComponent(formattedBody)}`;
+
+  const directGmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    PROFILE.email
+  )}`;
+
+  async function handleCopyEmail() {
+    try {
+      await navigator.clipboard.writeText(PROFILE.email);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
+    } catch {
+      // Clipboard API may be restricted in non-HTTPS contexts
+    }
+  }
 
   return (
     <SectionFrame id="contact">
@@ -103,11 +131,13 @@ export function ContactSection() {
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <a
-                  href={mailtoHref}
+                  href={gmailComposeHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 px-5 py-2.5 text-xs font-semibold text-white"
                 >
                   <Mail className="h-4 w-4" />
-                  Send via Email Client
+                  Send via Gmail
                 </a>
                 <button
                   type="button"
@@ -200,7 +230,9 @@ export function ContactSection() {
                   {status === "submitting" ? "Sending..." : "Send Message"}
                 </button>
                 <a
-                  href={mailtoHref}
+                  href={gmailComposeHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-[var(--border-subtle)] px-5 py-3 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors"
                 >
                   <Mail className="h-4 w-4 text-[var(--accent-blue)]" />
@@ -225,16 +257,38 @@ export function ContactSection() {
           </div>
 
           <div className="mt-6 space-y-3.5 text-sm">
-            <a
-              href={`mailto:${PROFILE.email}`}
-              className="flex items-center justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3.5 text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors"
-            >
-              <span className="inline-flex items-center gap-2.5 truncate">
+            <div className="flex items-center justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-3.5 text-[var(--text-secondary)] hover:border-[var(--border-strong)] transition-colors">
+              <a
+                href={directGmailHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`Compose email to ${PROFILE.email}`}
+                className="inline-flex items-center gap-2.5 min-w-0 flex-1 hover:text-[var(--text-primary)] transition-colors"
+              >
                 <Mail className="h-4 w-4 text-cyan-400 shrink-0" />
                 <span className="truncate">{PROFILE.email}</span>
-              </span>
-              <ExternalLink className="h-3.5 w-3.5 opacity-60 shrink-0" />
-            </a>
+                <ExternalLink className="h-3.5 w-3.5 opacity-60 shrink-0" />
+              </a>
+              <button
+                type="button"
+                onClick={handleCopyEmail}
+                aria-label="Copy email address"
+                title={copiedEmail ? "Copied!" : "Copy email address"}
+                className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-2.5 py-1 text-[11px] font-mono text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors cursor-pointer shrink-0"
+              >
+                {copiedEmail ? (
+                  <>
+                    <Check className="h-3 w-3 text-emerald-400" />
+                    <span className="text-emerald-300">Copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3 w-3" />
+                    <span>Copy</span>
+                  </>
+                )}
+              </button>
+            </div>
             <a
               href="https://www.linkedin.com/in/rishikesh-gopal"
               target="_blank"

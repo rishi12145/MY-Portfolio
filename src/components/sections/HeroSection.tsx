@@ -150,7 +150,9 @@ export function HeroSection() {
             </a>
 
             <a
-              href={`mailto:${PROFILE.email}`}
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="glass-panel rounded-2xl px-4 py-3 flex items-center justify-between gap-2 group hover:border-cyan-400/50 transition-all"
             >
               <div className="flex items-center gap-2.5 min-w-0">

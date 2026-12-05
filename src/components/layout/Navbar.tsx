@@ -142,9 +142,11 @@ export function Navbar() {
                 <Linkedin className="h-4 w-4" />
               </a>
               <a
-                href="mailto:rishikeshgopal2005@gmail.com"
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(PROFILE.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Email"
-                title="Email — rishikeshgopal2005@gmail.com"
+                title={`Email — ${PROFILE.email}`}
                 className="h-9 w-9 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-glass)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors"
               >
                 <Mail className="h-4 w-4" />

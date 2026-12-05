@@ -30,7 +30,7 @@ export const PROFILE: ProfileData = {
     },
     {
       label: "Email",
-      href: "mailto:rishikeshgopal2005@gmail.com",
+      href: "https://mail.google.com/mail/?view=cm&fs=1&to=rishikeshgopal2005@gmail.com",
       handle: "rishikeshgopal2005@gmail.com",
       platform: "email",
     },
