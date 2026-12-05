@@ -12,6 +12,7 @@ import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { EducationSection } from "@/components/sections/EducationSection";
 import { AchievementsSection } from "@/components/sections/AchievementsSection";
+import { CertificationsSection } from "@/components/sections/CertificationsSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { AnimationModal, type AnimationModalTarget } from "@/animations/core/AnimationModal";
 
@@ -40,6 +41,7 @@ export function PortfolioApp() {
           <SkillsSection />
           <EducationSection />
           <AchievementsSection />
+          <CertificationsSection />
           <ContactSection />
         </main>
         <Footer />

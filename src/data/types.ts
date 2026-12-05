@@ -1,15 +1,9 @@
 import type { AnimationId } from "@/animations/core/AnimationRegistry";
 
-export type ResumeTrackId = "ai-ml" | "sde" | "balanced";
-
-export interface ResumeLinkItem {
-  id: ResumeTrackId;
-  shortLabel: string;
+export interface PrimaryResume {
   label: string;
   fileName: string;
-  focus: string;
   viewUrl: string;
-  accent: "violet" | "cyan" | "blue";
 }
 
 export interface SocialLink {
@@ -30,7 +24,7 @@ export interface ProfileData {
   email: string;
   phone: string;
   socials: SocialLink[];
-  resumes: ResumeLinkItem[];
+  resume: PrimaryResume;
   heroStats: { label: string; value: string; detail: string }[];
 }
 
@@ -149,4 +143,25 @@ export interface AchievementItem {
   category: "Publication" | "Award" | "Competitive Programming" | "Scholarship" | "Leadership";
   description: string;
   highlights?: string[];
+}
+
+export type CertificateCategory =
+  | "internship"
+  | "certification"
+  | "award"
+  | "paper"
+  | "recommendation";
+
+export interface CertificateItem {
+  id: string;
+  title: string;
+  issuer: string;
+  issuedDate: string;
+  credentialId: string;
+  category: CertificateCategory;
+  categoryLabel: string;
+  previewImage: string;
+  pdfUrl?: string;
+  verifyUrl?: string;
+  summary: string;
 }

@@ -24,6 +24,7 @@ const SECTION_IDS = [
   "skills",
   "education",
   "achievements",
+  "certifications",
   "contact",
 ] as const;
 

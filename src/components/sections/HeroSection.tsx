@@ -5,7 +5,7 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   ChevronDown,
-  FileText,
+  ExternalLink,
   Github,
   Linkedin,
   Mail,
@@ -65,7 +65,7 @@ export function HeroSection() {
             {PROFILE.introduction}
           </motion.p>
 
-          {/* Primary Actions & Three Direct Resume Tracks */}
+          {/* Primary Actions: Explore Work, View Resume, Contact Me */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -81,47 +81,21 @@ export function HeroSection() {
             </a>
 
             <a
+              href={PROFILE.resume.viewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-glass)] backdrop-blur-md px-6 py-3.5 text-sm font-semibold text-[var(--text-primary)] hover:bg-violet-500/20 hover:-translate-y-0.5 transition-all"
+            >
+              <ExternalLink className="h-4 w-4 text-violet-400" />
+              View Resume
+            </a>
+
+            <a
               href="#contact"
               className="inline-flex items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-glass)] backdrop-blur-md px-6 py-3.5 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors"
             >
               Contact Me
             </a>
-          </motion.div>
-
-          {/* Three Separate Resume Buttons (AI / ML, SDE, Balanced) */}
-          <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.56, delay: 0.25 }}
-            className="mt-4 flex flex-wrap items-center gap-2.5"
-            role="group"
-            aria-label="Resume Tracks"
-          >
-            <span className="text-[11px] font-mono uppercase tracking-[0.18em] text-[var(--text-muted)] mr-1">
-              Resumes:
-            </span>
-            {PROFILE.resumes.map((res) => {
-              const accentClass =
-                res.accent === "violet"
-                  ? "hover:border-violet-400/55 hover:bg-violet-500/18 text-violet-400"
-                  : res.accent === "cyan"
-                  ? "hover:border-cyan-400/55 hover:bg-cyan-500/18 text-cyan-400"
-                  : "hover:border-blue-400/55 hover:bg-blue-500/18 text-blue-400";
-              return (
-                <a
-                  key={res.id}
-                  href={res.viewUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title={`${res.label} — ${res.fileName}`}
-                  className={`group inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-glass)] backdrop-blur-md px-4 py-2 text-xs font-semibold transition-all duration-200 hover:-translate-y-0.5 ${accentClass}`}
-                >
-                  <FileText className="h-3.5 w-3.5 shrink-0" />
-                  <span className="text-[var(--text-primary)]">{res.label}</span>
-                  <ArrowUpRight className="h-3 w-3 text-[var(--text-muted)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </a>
-              );
-            })}
           </motion.div>
 
           {/* Direct Starting Social Dock: GitHub, LinkedIn, Email */}

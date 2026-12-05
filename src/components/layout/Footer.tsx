@@ -12,17 +12,14 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center gap-4">
-          {PROFILE.resumes.map((res) => (
-            <a
-              key={res.id}
-              href={res.viewUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[var(--text-primary)] transition-colors"
-            >
-              {res.label}
-            </a>
-          ))}
+          <a
+            href={PROFILE.resume.viewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[var(--text-primary)] transition-colors"
+          >
+            View Resume
+          </a>
           <a
             href="https://github.com/rishi12145"
             target="_blank"

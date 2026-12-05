@@ -1,0 +1,118 @@
+import type { CertificateItem } from "./types";
+
+export const CERTIFICATES: CertificateItem[] = [
+  {
+    id: "iit-patna-internship-cert",
+    title: "Certificate of Internship Completion",
+    issuer: "IMPACT Lab, Dept. of CSE, IIT Patna • Dr. Rishav Singh",
+    issuedDate: "15 May – 15 Jul 2026 (Issued 3 Sep 2026)",
+    credentialId: "Cert. No. 0926INC0005",
+    category: "internship",
+    categoryLabel: "Internship Certificate",
+    previewImage: "/certificates/iit-patna-internship-certificate.png",
+    pdfUrl: "/certificates/iit-patna-internship-certificate.pdf",
+    summary:
+      "Official completion certificate for Summer Research Internship implementing FCN, ResUNet, SegFormer, and an Adaptive AI Framework for Multi-Temporal InSAR landslide detection.",
+  },
+  {
+    id: "icvgip-2025-authorship",
+    title: "ICVGIP '25 — Certificate of Authorship",
+    issuer: "16th ICVGIP '25 • Handwritten Document Forensics Workshop, IIT Mandi",
+    issuedDate: "Dec 17–20, 2025",
+    credentialId: "IIT Mandi • Program Chairs Certified",
+    category: "award",
+    categoryLabel: "Authorship Certificate",
+    previewImage: "/certificates/icvgip-2025-authorship-certificate.png",
+    pdfUrl: "/certificates/icvgip-2025-authorship-certificate.pdf",
+    summary:
+      "Awarded to Rishikesh Gopal, P. Sriya Reddy, Abhi Trivedi, and Deepika Gupta for authoring 'Benchmarking Deep Learning Approaches for Splicing Forgery Detection in Document Image Preprocessing Pipelines'.",
+  },
+  {
+    id: "nvidia-dli-deep-learning",
+    title: "Fundamentals of Deep Learning — Certificate of Competency",
+    issuer: "NVIDIA Deep Learning Institute (Greg Estes, VP)",
+    issuedDate: "Oct 18, 2025",
+    credentialId: "ID: 07suznlGQZi54d5GSLC6EA",
+    category: "certification",
+    categoryLabel: "Technical Certification",
+    previewImage: "/certificates/nvidia-deep-learning-certificate.png",
+    verifyUrl: "https://learn.nvidia.com/certificates?id=07suznlGQZi54d5GSLC6EA",
+    summary:
+      "Verified NVIDIA Deep Learning Institute Certificate of Competency demonstrating hands-on deep learning and neural network training proficiency.",
+  },
+  {
+    id: "cdac-cybergyan-cert",
+    title: "Ethical Hacking & Penetration Testing Virtual Internship",
+    issuer: "C-DAC, Noida • Ministry of Electronics & IT, Govt. of India",
+    issuedDate: "19 May – 3 Jul 2025",
+    credentialId: "No. 1643/336170/CG/(25)/2223",
+    category: "internship",
+    categoryLabel: "Internship Certificate",
+    previewImage: "/certificates/cdac-cybergyan-certificate.jpg",
+    summary:
+      "Official Government of India (MeitY) Cyber Gyan Project certificate for completing online training and Virtual Internship at C-DAC, Noida.",
+  },
+  {
+    id: "stockgro-completion-cert",
+    title: "Market Research and Ideas Intern — Certificate of Completion",
+    issuer: "StockGro • BigShot 4.0 (Ajay Lakhotia, Founder)",
+    issuedDate: "27 Oct 2025 – 9 Jan 2026 (Issued 24 Jan 2026)",
+    credentialId: "BigShot 4.0 Internship",
+    category: "internship",
+    categoryLabel: "Internship Certificate",
+    previewImage: "/certificates/stockgro-completion-certificate.jpg",
+    summary:
+      "Completed Market Research and Ideas Internship under BigShot 4.0 covering market research, financial analysis, idea generation, and financial awareness initiatives.",
+  },
+  {
+    id: "stockgro-best-ideas-award",
+    title: "StockGro BigShot 4.0 — Best Ideas Award",
+    issuer: "StockGro (Ajay Lakhotia, Founder)",
+    issuedDate: "24 Jan 2026",
+    credentialId: "Outstanding Contribution Award",
+    category: "award",
+    categoryLabel: "Award",
+    previewImage: "/certificates/stockgro-best-ideas-award.jpg",
+    summary:
+      "Recognized with the Best Ideas Award for innovative ideas, market research, and strategic insights driving business impact and product initiatives.",
+  },
+  {
+    id: "iiit-vadodara-lor",
+    title: "Faculty Letter of Recommendation",
+    issuer: "Dr. Deepika Gupta • Assistant Professor, CSE, IIITV-ICD",
+    issuedDate: "23 Feb 2026",
+    credentialId: "Official Academic LoR",
+    category: "recommendation",
+    categoryLabel: "Letter of Recommendation",
+    previewImage: "/certificates/iiit-vadodara-lor.png",
+    pdfUrl: "/certificates/iiit-vadodara-lor.pdf",
+    summary:
+      "Endorsement from Dr. Deepika Gupta highlighting dataset preparation, transfer-learning CNN implementation, validation analysis, and conference publication contribution.",
+  },
+  {
+    id: "icvgip-2025-paper-doc",
+    title: "ICVGIP '25 Research Paper (Full Manuscript)",
+    issuer: "Proceedings of ICVGIP '25 • Mandi, India (8 Pages)",
+    issuedDate: "Dec 17, 2025",
+    credentialId: "Splicing Forgery Benchmarking",
+    category: "paper",
+    categoryLabel: "Research Paper",
+    previewImage: "/certificates/icvgip-2025-splicing-paper.png",
+    pdfUrl: "/certificates/icvgip-2025-splicing-paper.pdf",
+    summary:
+      "Full 8-page paper benchmarking ResNet50 (99.40%), InceptionV3 (96.20%), and DenseNet201 (99.42% accuracy, 0.99 AUC-ROC) on CASIA 2.0.",
+  },
+  {
+    id: "iit-patna-insar-paper-doc",
+    title: "IIT Patna Research Paper — Agentic SegFormer-B2",
+    issuer: "Dept. of CSE, Indian Institute of Technology Patna (9 Pages)",
+    issuedDate: "2026",
+    credentialId: "Multi-Temporal InSAR Assessment",
+    category: "paper",
+    categoryLabel: "Research Paper",
+    previewImage: "/certificates/iit-patna-insar-paper.png",
+    pdfUrl: "/certificates/iit-patna-insar-paper.pdf",
+    summary:
+      "9-page research manuscript detailing Multi-Temporal InSAR segmentation with SegFormer-B2 and a rule-based agentic training controller on ISSLIDE (98.60% acc., 80.70% Dice).",
+  },
+];

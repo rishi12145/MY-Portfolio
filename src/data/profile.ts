@@ -41,35 +41,11 @@ export const PROFILE: ProfileData = {
       platform: "phone",
     },
   ],
-  resumes: [
-    {
-      id: "ai-ml",
-      shortLabel: "AI / ML",
-      label: "AI / ML Resume",
-      fileName: "AI_ML_Resume.pdf",
-      focus: "Applied ML, Computer Vision, InSAR & Deep Learning",
-      viewUrl: "https://drive.google.com/file/d/14EcBleMcVfWTazG_ImS2qLcsM9pgd_dR/view?usp=drive_link",
-      accent: "violet",
-    },
-    {
-      id: "sde",
-      shortLabel: "SDE",
-      label: "SDE Resume",
-      fileName: "SDE_Resume.pdf",
-      focus: "Full-Stack Systems, Backend, Security & Databases",
-      viewUrl: "https://drive.google.com/file/d/1b8sTyjnWnknyhbZ76p7S8Tw6hUujn122/view?usp=drive_link",
-      accent: "cyan",
-    },
-    {
-      id: "balanced",
-      shortLabel: "Balanced",
-      label: "Balanced Resume",
-      fileName: "Rishikesh_Gopal_Resume.pdf",
-      focus: "Combined Software Engineering, AI & Research Profile",
-      viewUrl: "https://drive.google.com/file/d/1s0pGK8BVy6dGGHIU9wncOPRw-cSyZFjD/view?usp=drive_link",
-      accent: "blue",
-    },
-  ],
+  resume: {
+    label: "View Resume",
+    fileName: "Rishikesh_Gopal_Resume.pdf",
+    viewUrl: "https://drive.google.com/file/d/1s0pGK8BVy6dGGHIU9wncOPRw-cSyZFjD/view?usp=drive_link",
+  },
   heroStats: [
     {
       label: "Publication",

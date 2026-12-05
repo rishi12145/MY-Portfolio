@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import {
-  ArrowUpRight,
   CheckCircle2,
   ExternalLink,
   FileText,
@@ -55,67 +54,36 @@ export function ContactSection() {
   return (
     <SectionFrame id="contact">
       <SectionHeader
-        eyebrow="08 / Resumes & Contact"
-        title="View Resumes or Start a Conversation"
+        eyebrow="09 / Resume & Contact"
+        title="View Resume or Start a Conversation"
         description="Available for software engineering, full-stack development, and applied AI/ML opportunities."
       />
 
-      {/* Three Separate Resume Cards / Direct Google Drive Buttons */}
-      <div data-reveal className="mb-10 grid grid-cols-1 md:grid-cols-3 gap-4">
-        {PROFILE.resumes.map((res) => {
-          const badgeStyle =
-            res.accent === "violet"
-              ? "bg-violet-500/15 border-violet-400/35 text-violet-400"
-              : res.accent === "cyan"
-              ? "bg-cyan-500/15 border-cyan-400/35 text-cyan-400"
-              : "bg-blue-500/15 border-blue-400/35 text-blue-400";
-          const btnStyle =
-            res.accent === "violet"
-              ? "from-violet-600 to-fuchsia-600 shadow-violet-600/20"
-              : res.accent === "cyan"
-              ? "from-cyan-600 to-blue-600 shadow-cyan-600/20"
-              : "from-blue-600 to-violet-600 shadow-blue-600/20";
+      {/* Single Balanced Resume Card */}
+      <div data-reveal className="mb-10 glass-panel rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-center gap-3.5">
+          <span className="h-11 w-11 rounded-2xl bg-blue-500/15 border border-blue-400/30 flex items-center justify-center shrink-0">
+            <FileText className="h-5 w-5 text-blue-400" />
+          </span>
+          <div>
+            <div className="font-mono text-xs uppercase tracking-wider text-[var(--accent-blue)]">
+              {PROFILE.resume.fileName}
+            </div>
+            <p className="text-sm text-[var(--text-secondary)] mt-0.5">
+              Complete engineering, internship, project, and academic CV on Google Drive.
+            </p>
+          </div>
+        </div>
 
-          return (
-            <a
-              key={res.id}
-              href={res.viewUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group glass-panel rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-1 hover:border-[var(--border-strong)] transition-all duration-200"
-            >
-              <div className="flex items-start justify-between gap-3">
-                <div className="flex items-center gap-3 min-w-0">
-                  <span
-                    className={`h-10 w-10 rounded-xl border flex items-center justify-center shrink-0 ${badgeStyle}`}
-                  >
-                    <FileText className="h-5 w-5" />
-                  </span>
-                  <div className="min-w-0">
-                    <div className="font-display text-base font-semibold text-[var(--text-primary)] truncate">
-                      {res.label}
-                    </div>
-                    <div className="font-mono text-[11px] text-[var(--text-muted)] truncate">
-                      {res.fileName}
-                    </div>
-                  </div>
-                </div>
-                <ArrowUpRight className="h-4 w-4 text-[var(--text-muted)] group-hover:text-[var(--text-primary)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
-              </div>
-
-              <p className="text-xs text-[var(--text-secondary)] leading-relaxed">
-                {res.focus}
-              </p>
-
-              <span
-                className={`inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r ${btnStyle} px-4 py-2.5 text-xs font-semibold text-white shadow-md group-hover:brightness-110 transition-all`}
-              >
-                <FileText className="h-3.5 w-3.5" />
-                {res.shortLabel}
-              </span>
-            </a>
-          );
-        })}
+        <a
+          href={PROFILE.resume.viewUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 px-6 py-3 text-sm font-semibold text-white hover:brightness-110 transition-all shrink-0"
+        >
+          <ExternalLink className="h-4 w-4" />
+          View Resume
+        </a>
       </div>
 
       {/* Contact Form + Direct Channels */}
