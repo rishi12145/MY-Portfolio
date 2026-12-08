@@ -41,22 +41,13 @@ function CameraRig({ reducedMotion }: { reducedMotion: boolean }) {
 
 export function GlobalCosmicBackground() {
   const device = useDevice();
-  const { theme, skyMode } = useTheme();
+  const { skyMode } = useTheme();
   const readingTarget = useReadingTarget();
   const [eventSource, setEventSource] = useState<HTMLElement | undefined>(undefined);
 
   useEffect(() => {
     setEventSource(document.documentElement);
   }, []);
-
-  if (theme === "light") {
-    return (
-      <div
-        aria-hidden="true"
-        className="fixed inset-0 z-0 pointer-events-none bg-gradient-to-br from-[#f4f7fb] via-[#eef3fb] to-[#e4ecf8]"
-      />
-    );
-  }
 
   if (device.ready && (!device.webgl || device.saveData)) {
     const fallbackGrad =

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
+import { ExternalLink, Github, Linkedin, Mail, Menu, Sparkles, X } from "lucide-react";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { type SkyMode, useTheme } from "@/providers/ThemeProvider";
 import { PROFILE } from "@/data/profile";
@@ -22,7 +22,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [progress, setProgress] = useState(0);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { theme, skyMode, toggleTheme, setSkyMode } = useTheme();
+  const { skyMode, setSkyMode } = useTheme();
   const activeId = useScrollSpy(["hero", ...NAV_LINKS.map((l) => l.id)], 160);
 
   const skyOptions: { id: SkyMode; label: string; dot: string }[] = [
@@ -152,15 +152,6 @@ export function Navbar() {
                 <Mail className="h-4 w-4" />
               </a>
             </div>
-
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-              className="h-9 w-9 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-glass)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors cursor-pointer"
-            >
-              {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-            </button>
 
             <a
               href={PROFILE.resume.viewUrl}

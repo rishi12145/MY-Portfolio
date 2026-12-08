@@ -27,7 +27,7 @@ interface Comet {
 
 export function CosmicBackdrop() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const { theme, skyMode } = useTheme();
+  const { skyMode } = useTheme();
   const { reducedMotion, isMobile } = useDevice();
 
   useEffect(() => {
@@ -105,13 +105,6 @@ export function CosmicBackdrop() {
       const t = now * 0.001;
 
       ctx.clearRect(0, 0, width, height);
-
-      if (theme === "light") {
-        // Subtle crisp blueprint sky for light mode
-        ctx.fillStyle = "rgba(244, 247, 251, 0.92)";
-        ctx.fillRect(0, 0, width, height);
-        return;
-      }
 
       // Base pure black night sky
       ctx.fillStyle = "#020307";
@@ -325,7 +318,7 @@ export function CosmicBackdrop() {
       cancelAnimationFrame(rafId);
       window.removeEventListener("resize", resize);
     };
-  }, [theme, skyMode, reducedMotion, isMobile]);
+  }, [skyMode, reducedMotion, isMobile]);
 
   return (
     <canvas
