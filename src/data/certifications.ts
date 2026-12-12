@@ -42,7 +42,7 @@ export const CERTIFICATES: CertificateItem[] = [
   },
   {
     id: "cdac-cybergyan-cert",
-    title: "Ethical Hacking & Penetration Testing Virtual Internship",
+    title: "Ethical Hacking & Penetration Testing Internship",
     issuer: "C-DAC, Noida • Ministry of Electronics & IT, Govt. of India",
     issuedDate: "19 May – 3 Jul 2025",
     credentialId: "No. 1643/336170/CG/(25)/2223",
@@ -50,7 +50,7 @@ export const CERTIFICATES: CertificateItem[] = [
     categoryLabel: "Internship Certificate",
     previewImage: "/certificates/cdac-cybergyan-certificate.jpg",
     summary:
-      "Official Government of India (MeitY) Cyber Gyan Project certificate for completing online training and Virtual Internship at C-DAC, Noida.",
+      "Official Government of India (MeitY) Cyber Gyan Project certificate for completing the Ethical Hacking & Penetration Testing training and Internship at C-DAC, Noida.",
   },
   {
     id: "stockgro-completion-cert",

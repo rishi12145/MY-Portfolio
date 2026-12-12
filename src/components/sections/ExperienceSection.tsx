@@ -115,7 +115,7 @@ export function ExperienceSection({
 
                     {!(isExpanded && exp.researchDetails) && (
                       <ul className="mt-4 space-y-2 border-t border-[var(--border-subtle)] pt-3.5">
-                        {(isExpanded ? exp.bullets : exp.bullets.slice(0, 3)).map((bullet, idx) => (
+                        {(isExpanded ? exp.bullets : exp.bullets.slice(0, 4)).map((bullet, idx) => (
                           <li
                             key={idx}
                             className="text-xs sm:text-sm text-[var(--text-secondary)] flex items-start gap-2.5 leading-relaxed"

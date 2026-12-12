@@ -33,7 +33,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     image: "/images/projects/vaultofcodes-poster.jpg",
     organization: "VaultofCodes",
     role: "AI Intern",
-    period: "Aug 2025 – Oct 2025",
+    period: "Aug 2025 – Sep 2025",
     location: "Remote",
     domain: "Generative AI & LLM Systems",
     summary:
@@ -44,12 +44,13 @@ export const EXPERIENCES: ExperienceItem[] = [
       { label: "Satisfaction", value: "80% Positive" },
     ],
     bullets: [
-      "Created an LLM-based AI assistant for 50+ users supporting question answering, summarization, and content generation.",
+      "Created an LLM-based AI assistant for 50+ users, supporting question answering, summarization, and content generation.",
       "Delivered a chatbot using Python and Generative AI, handling 100+ interactions with 80% user satisfaction.",
-      "Refined response relevance and consistency through prompt engineering and context-aware workflows.",
-      "Prototyped LLM-based applications using LangChain and AI agents.",
+      "Refined response relevance and consistency through AI engineering and context-aware workflows.",
+      "Prototyped LLM-based applications with LangChain and AI agents.",
+      "Structured modular context-retrieval and response pipelines in Python to sustain reliable multi-turn outputs.",
     ],
-    technologies: ["Python", "Generative AI", "LangChain", "AI Agents", "Prompt Engineering", "RAG"],
+    technologies: ["Python", "Generative AI", "LangChain", "AI Agents", "AI Engineering", "RAG"],
   },
   {
     id: "cybergyan-cdac",

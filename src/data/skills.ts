@@ -15,7 +15,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     tagline: "Agentic workflows, RAG & context-aware LLM systems",
     accentColor: "#8B5CF6",
     geometry: "icosahedron",
-    skills: ["Generative AI", "AI Agents", "RAG", "LangChain", "LangGraph", "Prompt Engineering", "LLM-based Applications"],
+    skills: ["Generative AI", "AI Agents", "RAG", "LangChain", "LangGraph", "AI Engineering", "LLM-based Applications"],
   },
   {
     id: "machine-learning",
