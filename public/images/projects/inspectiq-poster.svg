@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" width="1024" height="576" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1024" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030612"/>
+      <stop offset="52%" stop-color="#060c1f"/>
+      <stop offset="100%" stop-color="#0a091e"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.28" cy="0.48" r="0.45">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.78" cy="0.42" r="0.45">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="anomalyHeat" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.56"/>
+      <stop offset="78%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pcbGrad" x1="110" y1="165" x2="380" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2436"/>
+      <stop offset="100%" stop-color="#09152b"/>
+    </linearGradient>
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Dark Cosmic Frame -->
+  <rect width="1024" height="576" fill="url(#bgGrad)"/>
+  <rect width="1024" height="576" fill="url(#techGrid)"/>
+  <rect width="1024" height="576" fill="url(#glowCyan)"/>
+  <rect width="1024" height="576" fill="url(#glowViolet)"/>
+
+  <!-- Header Chrome -->
+  <rect x="28" y="22" width="968" height="56" rx="14" fill="#070d1e" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.55"/>
+  <circle cx="52" cy="50" r="6" fill="#22d3ee"/>
+  <circle cx="52" cy="50" r="11" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.5"/>
+  <text x="74" y="47" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="700" letter-spacing="0.4">InspectIQ</text>
+  <text x="172" y="47" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">Autonomous Visual Quality Inspector</text>
+  <text x="74" y="64" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">MULTI-VIEW COMPUTER VISION  •  AGENTIC LANGGRAPH WORKFLOW  •  CUSTOM REAL-IAD EVAL</text>
+
+  <rect x="752" y="34" width="228" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <circle cx="770" cy="50" r="4" fill="#34d399"/>
+  <text x="782" y="54" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11">Illustrative System Diagram</text>
+
+  <!-- LEFT PANEL: Multi-View Industrial PCB Inspection Bay -->
+  <rect x="28" y="96" width="416" height="370" rx="20" fill="#060b18" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.32"/>
+  <text x="48" y="122" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">01 / MULTI-VIEW CAPTURE &amp; LOCALIZATION</text>
+
+  <!-- Camera Angle Pills C1 - C5 -->
+  <g font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">
+    <rect x="48" y="136" width="42" height="22" rx="11" fill="#0c4a6e" fill-opacity="0.6" stroke="#38bdf8"/>
+    <text x="69" y="151" fill="#e0f2fe" text-anchor="middle">C1</text>
+    <rect x="98" y="136" width="42" height="22" rx="11" fill="#0f172a" stroke="#475569"/>
+    <text x="119" y="151" fill="#94a3b8" text-anchor="middle">C2</text>
+    <rect x="148" y="136" width="42" height="22" rx="11" fill="#3b0764" fill-opacity="0.7" stroke="#a855f7"/>
+    <text x="169" y="151" fill="#f3e8ff" text-anchor="middle">C3 ✓</text>
+    <rect x="198" y="136" width="42" height="22" rx="11" fill="#0f172a" stroke="#475569"/>
+    <text x="219" y="151" fill="#94a3b8" text-anchor="middle">C4</text>
+    <rect x="248" y="136" width="42" height="22" rx="11" fill="#0f172a" stroke="#475569"/>
+    <text x="269" y="151" fill="#94a3b8" text-anchor="middle">C5</text>
+
+    <rect x="304" y="136" width="122" height="22" rx="11" fill="#052e16" fill-opacity="0.7" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="365" y="151" fill="#6ee7b7" text-anchor="middle">Quality: Sharp</text>
+  </g>
+
+  <!-- Synthetic Electronic Assembly / PCB Board -->
+  <rect x="64" y="176" width="344" height="232" rx="16" fill="url(#pcbGrad)" stroke="#1e40af" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Copper traces -->
+  <g stroke="#22d3ee" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+    <path d="M 96 226 H 170 L 188 244 H 264"/>
+    <path d="M 96 254 H 158 L 176 272 H 260"/>
+    <path d="M 96 286 H 172 L 194 308 H 274"/>
+    <path d="M 96 322 H 236 L 258 344 H 346"/>
+    <path d="M 282 222 H 370"/>
+    <path d="M 282 260 H 352 L 368 276 H 386"/>
+    <path d="M 282 320 H 366"/>
+  </g>
+
+  <!-- Main Processor IC Package -->
+  <rect x="176" y="236" width="96" height="84" rx="10" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="190" y="250" width="68" height="56" rx="6" fill="#1e293b" stroke="#475569"/>
+  <text x="224" y="276" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10" text-anchor="middle">IC-MODULE</text>
+  <text x="224" y="292" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="9" text-anchor="middle">BATCH-42</text>
+
+  <!-- Pin array left & right of IC -->
+  <g fill="#fbbf24" fill-opacity="0.82">
+    <rect x="166" y="246" width="10" height="5" rx="1"/>
+    <rect x="166" y="260" width="10" height="5" rx="1"/>
+    <rect x="166" y="274" width="10" height="5" rx="1"/>
+    <rect x="166" y="288" width="10" height="5" rx="1"/>
+    <rect x="166" y="302" width="10" height="5" rx="1"/>
+    <rect x="272" y="246" width="10" height="5" rx="1"/>
+    <rect x="272" y="260" width="10" height="5" rx="1"/>
+    <rect x="272" y="274" width="10" height="5" rx="1"/>
+    <rect x="272" y="288" width="10" height="5" rx="1"/>
+    <rect x="272" y="302" width="10" height="5" rx="1"/>
+  </g>
+
+  <!-- Auxiliary SMD Capacitors -->
+  <rect x="94" y="210" width="28" height="16" rx="3" fill="#1e293b" stroke="#64748b"/>
+  <rect x="94" y="244" width="28" height="16" rx="3" fill="#1e293b" stroke="#64748b"/>
+  <rect x="94" y="314" width="28" height="16" rx="3" fill="#1e293b" stroke="#64748b"/>
+  <circle cx="352" cy="212" r="14" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="352" cy="212" r="7" fill="#334155"/>
+
+  <!-- WideResNet50-2 Anomaly Heatmap Overlay + Defect Region -->
+  <circle cx="326" cy="306" r="56" fill="url(#anomalyHeat)"/>
+  <path d="M 308 310 L 324 294 L 342 316" stroke="#fecdd3" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- YOLO11s Bounding Box Overlay -->
+  <rect x="284" y="266" width="84" height="78" rx="6" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 3"/>
+  <rect x="284" y="245" width="104" height="20" rx="5" fill="#0891b2"/>
+  <text x="291" y="259" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">YOLO11s • defect</text>
+
+  <!-- Normal Reference Thumbnail Bar inside left bay -->
+  <rect x="64" y="418" width="344" height="34" rx="10" fill="#0b1326" stroke="#334155"/>
+  <text x="78" y="439" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">Normal Reference Match: Bank [cat_c3]</text>
+  <text x="394" y="439" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="10.5" text-anchor="end">6,000 Refs</text>
+
+  <!-- RIGHT PANEL: Dual Vision -> Calibration -> LangGraph Agentic Loop -->
+  <rect x="464" y="96" width="532" height="370" rx="20" fill="#060b18" fill-opacity="0.9" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="486" y="122" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">02 / DUAL VISION &amp; LANGGRAPH INVESTIGATION PIPELINE</text>
+
+  <!-- Branch A: YOLO11s -->
+  <rect x="486" y="142" width="234" height="86" rx="14" fill="#0c182e" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="502" y="164" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">BRANCH A • SUPERVISED</text>
+  <text x="502" y="185" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">YOLO11s Detector</text>
+  <text x="502" y="205" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">640×640 • 9.43M Params</text>
+  <text x="502" y="219" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.5">57.55% mAP@50 • 304 ms CPU</text>
+
+  <!-- Branch B: WideResNet50-2 -->
+  <rect x="740" y="142" width="234" height="86" rx="14" fill="#170f2e" stroke="#a855f7" stroke-opacity="0.55"/>
+  <text x="756" y="164" fill="#c084fc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">BRANCH B • PATCH MEMORY</text>
+  <text x="756" y="185" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">WideResNet50-2</text>
+  <text x="756" y="205" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">150 Banks • 784×1536 Patches</text>
+  <text x="756" y="219" fill="#e9d5ff" font-family="ui-monospace, monospace" font-size="10.5">Heatmaps + k-NN Retrieval</text>
+
+  <!-- Connectors down to Logistic Fusion -->
+  <path d="M 603 228 V 248 L 690 264" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.7"/>
+  <path d="M 857 228 V 248 L 770 264" stroke="#a855f7" stroke-width="1.8" stroke-opacity="0.7"/>
+
+  <!-- Score Fusion Node -->
+  <rect x="520" y="264" width="420" height="44" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.6"/>
+  <text x="730" y="283" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Calibrated Logistic Score Fusion (151 Category-View Profiles)</text>
+  <text x="730" y="299" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="10.5" text-anchor="middle">s = sigmoid(1.106·x1 + 0.355·x2 − 3.017)  •  Fusion AUROC: 96.17%</text>
+
+  <!-- Connector to LangGraph Workflow -->
+  <path d="M 730 308 V 326" stroke="#60a5fa" stroke-width="2"/>
+
+  <!-- LangGraph Stateful Loop Card -->
+  <rect x="486" y="326" width="488" height="72" rx="14" fill="#0b1326" stroke="#22d3ee" stroke-opacity="0.55"/>
+  <text x="504" y="348" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STATEFUL LANGGRAPH ENGINE • 13 NODES • 13 TOOLS • 6 ROUTERS</text>
+  <text x="504" y="368" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Multi-View Evidence Aggregation • Disagreement Resolution • Human Escalation</text>
+  <text x="504" y="385" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Memory: Working Evidence  +  SQLite Checkpoints  +  150 NPZ Feature Banks</text>
+
+  <!-- Feedback Loop Arc back to Multi-View Capture -->
+  <path d="M 486 362 H 452 V 184 H 482" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Operational Decision Pills: PASS / REJECT / REVIEW -->
+  <g font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">
+    <rect x="486" y="414" width="152" height="36" rx="10" fill="#052e16" stroke="#10b981" stroke-opacity="0.7"/>
+    <text x="562" y="436" fill="#6ee7b7" text-anchor="middle">PASS  (Accepted)</text>
+
+    <rect x="654" y="414" width="152" height="36" rx="10" fill="#451a03" stroke="#f59e0b" stroke-opacity="0.7"/>
+    <text x="730" y="436" fill="#fcd34d" text-anchor="middle">REVIEW (Human)</text>
+
+    <rect x="822" y="414" width="152" height="36" rx="10" fill="#4c0519" stroke="#f43f5e" stroke-opacity="0.7"/>
+    <text x="898" y="436" fill="#fda4af" text-anchor="middle">REJECT (Defect)</text>
+  </g>
+
+  <!-- BOTTOM VERIFIED METRICS STRIP -->
+  <g>
+    <rect x="28" y="484" width="230" height="66" rx="14" fill="#080e20" stroke="#334155"/>
+    <text x="46" y="508" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">FUSION AUROC (V2 TEST)</text>
+    <text x="46" y="534" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="800">96.17%</text>
+
+    <rect x="274" y="484" width="230" height="66" rx="14" fill="#080e20" stroke="#334155"/>
+    <text x="292" y="508" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">DEFECT RECALL (V2)</text>
+    <text x="292" y="534" fill="#a78bfa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="800">97.22%</text>
+
+    <rect x="520" y="484" width="230" height="66" rx="14" fill="#080e20" stroke="#334155"/>
+    <text x="538" y="508" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">PRODUCT CATEGORIES</text>
+    <text x="538" y="534" fill="#34d399" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="800">30 Cats • 19,198 Imgs</text>
+
+    <rect x="766" y="484" width="230" height="66" rx="14" fill="#080e20" stroke="#334155"/>
+    <text x="784" y="508" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">CPU LATENCY (8GB LAPTOP)</text>
+    <text x="784" y="534" fill="#fbbf24" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="800">~677 ms / img</text>
+  </g>
+</svg>

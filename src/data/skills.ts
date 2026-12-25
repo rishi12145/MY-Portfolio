@@ -15,7 +15,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     tagline: "Agentic workflows, RAG & context-aware LLM systems",
     accentColor: "#8B5CF6",
     geometry: "icosahedron",
-    skills: ["Generative AI", "AI Agents", "RAG", "LangChain", "LangGraph", "AI Engineering", "LLM-based Applications"],
+    skills: ["Generative AI", "AI Agents", "RAG", "LangChain", "LangGraph", "Qdrant", "Sentence Transformers", "AI Engineering", "LLM-based Applications"],
   },
   {
     id: "machine-learning",
@@ -39,7 +39,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     tagline: "CNNs, Vision Transformers & Siamese architectures",
     accentColor: "#60A5FA",
     geometry: "torus",
-    skills: ["PyTorch", "TensorFlow", "SegFormer-B2", "ResNet50 / DenseNet201", "EfficientNet-B0", "Siamese & Triplet Loss"],
+    skills: ["PyTorch", "TensorFlow", "YOLO11s", "WideResNet50-2", "DistilBERT", "SegFormer-B2", "ResNet50 / DenseNet201", "EfficientNet-B0", "Siamese & Triplet Loss"],
   },
   {
     id: "remote-sensing",
@@ -55,7 +55,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     tagline: "Cloud-synced SPAs, real-time sockets & access control",
     accentColor: "#818CF8",
     geometry: "box",
-    skills: ["React 18", "Node.js", "Express.js", "PostgreSQL", "Supabase (RLS)", "MongoDB", "MySQL", "WebSockets", "REST APIs", "RBAC & JWT", "Static Analysis"],
+    skills: ["React 18", "FastAPI", "Node.js", "Express.js", "PostgreSQL", "SQLite", "Supabase (RLS)", "MongoDB", "MySQL", "WebSockets", "SSE Streaming", "REST APIs", "RBAC & JWT", "Static Analysis"],
   },
   {
     id: "dev-tools",
@@ -63,6 +63,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
     tagline: "Version control, CI/CD, visualization & deployment",
     accentColor: "#CBD5E1",
     geometry: "cylinder",
-    skills: ["Git", "GitHub", "CI/CD", "Docker", "Postman", "Cloudflare Pages", "Vite", "Tailwind CSS", "D3.js", "Chart.js", "Recharts", "Framer Motion"],
+    skills: ["Git", "GitHub", "CI/CD", "Docker", "Playwright", "NetworkX", "Postman", "Cloudflare Pages", "Vite", "Tailwind CSS", "D3.js", "Chart.js", "Recharts", "Framer Motion"],
   },
 ];

@@ -3,6 +3,8 @@ import type { ComponentType } from "react";
 import type { SceneRuntimeProps } from "./types";
 
 export type AnimationId =
+  | "inspectiq"
+  | "marketmind"
   | "landslide"
   | "medical-anomaly"
   | "signature-forgery"
@@ -30,6 +32,8 @@ export interface AnimationDefinition {
   Component: ComponentType<SceneRuntimeProps>;
 }
 
+const InspectIQScene = dynamic(() => import("../projects/InspectIQScene").then((m) => m.InspectIQScene), { ssr: false });
+const MarketMindScene = dynamic(() => import("../projects/MarketMindScene").then((m) => m.MarketMindScene), { ssr: false });
 const LandslideScene = dynamic(() => import("../projects/LandslideScene").then((m) => m.LandslideScene), { ssr: false });
 const MedicalAnomalyScene = dynamic(() => import("../projects/MedicalAnomalyScene").then((m) => m.MedicalAnomalyScene), { ssr: false });
 const SignatureVerificationScene = dynamic(() => import("../projects/SignatureVerificationScene").then((m) => m.SignatureVerificationScene), { ssr: false });
@@ -52,6 +56,36 @@ const ComputerVisionRepoScene = dynamic(() => import("../projects/StandaloneRepo
 const FewShotResearchScene = dynamic(() => import("../projects/StandaloneRepoScenes").then((m) => m.FewShotResearchScene), { ssr: false });
 
 export const ANIMATION_REGISTRY: Record<AnimationId, AnimationDefinition> = {
+  inspectiq: {
+    id: "inspectiq",
+    durationSec: 22,
+    summary: "Multi-view industrial visual inspection pipeline: 5 camera views pass quality assessment before dual YOLO11s detection and WideResNet50-2 patch anomaly matching feed calibrated logistic fusion and a 13-tool stateful LangGraph investigation workflow.",
+    stages: [
+      "Multi-View Rig",
+      "Quality Check",
+      "Dual CV Branches",
+      "Logistic Fusion",
+      "LangGraph Loop",
+      "Decision Policy",
+      "Report & CPU Parity",
+    ],
+    Component: InspectIQScene,
+  },
+  marketmind: {
+    id: "marketmind",
+    durationSec: 22,
+    summary: "MarketMind AI multi-agent intelligence workflow: Supervisor plans scoped roles across 10 sources, Qdrant + BM25 RRF RAG retrieves evidence for DistilBERT & Entity ML, SHA-256 verification gates conditional follow-up loops, and NetworkX KG feeds live SSE dashboards.",
+    stages: [
+      "Supervisor Plan",
+      "10-Source Sync",
+      "Qdrant + BM25 RAG",
+      "ML & Specialists",
+      "SHA-256 Audit & Loop",
+      "NetworkX Knowledge Graph",
+      "SSE BI & Benchmarks",
+    ],
+    Component: MarketMindScene,
+  },
   landslide: {
     id: "landslide",
     durationSec: 21,

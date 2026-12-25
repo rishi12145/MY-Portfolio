@@ -9,11 +9,13 @@ import { GITHUB_REPOSITORIES } from "@/data/repositories";
 import type { ProjectCategory, ProjectItem } from "@/data/types";
 import { SectionFrame, SectionHeader } from "@/components/layout/SectionFrame";
 import type { AnimationModalTarget } from "@/animations/core/AnimationModal";
+import { InspectIQCaseStudy } from "@/components/projects/InspectIQCaseStudy";
+import { MarketMindCaseStudy } from "@/components/projects/MarketMindCaseStudy";
 
 const FILTERS: { id: "all" | ProjectCategory; label: string }[] = [
   { id: "all", label: `All Projects (${PROJECTS.length})` },
   { id: "remote-sensing", label: "Remote Sensing" },
-  { id: "ai-cv", label: "AI, CV & RL" },
+  { id: "ai-cv", label: "Agentic AI, CV & RL" },
   { id: "full-stack", label: "Full-Stack" },
   { id: "systems", label: "Hardware & Systems" },
 ];
@@ -95,7 +97,11 @@ function ProjectDetailModal({
                 {project.subtitle}
               </p>
 
-              <div className="grid grid-cols-3 gap-3 mt-6">
+              <div
+                className={`grid gap-3 mt-6 ${
+                  project.metrics.length >= 4 ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-3"
+                }`}
+              >
                 {project.metrics.map((m) => (
                   <div
                     key={m.label}
@@ -115,36 +121,44 @@ function ProjectDetailModal({
                 {project.description}
               </p>
 
-              <div className="mt-6 border-t border-[var(--border-subtle)] pt-5">
-                <h4 className="text-xs font-mono uppercase tracking-wider text-[var(--accent-blue)] mb-3">
-                  Architecture &amp; Engineering Highlights
-                </h4>
-                <ul className="space-y-2.5">
-                  {project.architecture.map((line, i) => (
-                    <li
-                      key={i}
-                      className="text-sm text-[var(--text-secondary)] flex items-start gap-2.5 leading-relaxed"
-                    >
-                      <span
-                        className="mt-2 h-1.5 w-1.5 rounded-full shrink-0"
-                        style={{ backgroundColor: project.accentColor }}
-                      />
-                      <span>{line}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {project.caseStudyKey === "inspectiq" ? (
+                <InspectIQCaseStudy />
+              ) : project.caseStudyKey === "marketmind" ? (
+                <MarketMindCaseStudy />
+              ) : (
+                <>
+                  <div className="mt-6 border-t border-[var(--border-subtle)] pt-5">
+                    <h4 className="text-xs font-mono uppercase tracking-wider text-[var(--accent-blue)] mb-3">
+                      Architecture &amp; Engineering Highlights
+                    </h4>
+                    <ul className="space-y-2.5">
+                      {project.architecture.map((line, i) => (
+                        <li
+                          key={i}
+                          className="text-sm text-[var(--text-secondary)] flex items-start gap-2.5 leading-relaxed"
+                        >
+                          <span
+                            className="mt-2 h-1.5 w-1.5 rounded-full shrink-0"
+                            style={{ backgroundColor: project.accentColor }}
+                          />
+                          <span>{line}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
-              <div className="mt-6 flex flex-wrap gap-2">
-                {project.technologies.map((tech) => (
-                  <span
-                    key={tech}
-                    className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 text-xs font-mono text-[var(--text-secondary)]"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
+                  <div className="mt-6 flex flex-wrap gap-2">
+                    {project.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-3 py-1 text-xs font-mono text-[var(--text-secondary)]"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </>
+              )}
 
               <div className="mt-7 flex flex-wrap items-center gap-3 pt-5 border-t border-[var(--border-subtle)]">
                 <button
@@ -293,7 +307,11 @@ export function ProjectsSection({
                   {project.description}
                 </p>
 
-                <div className="grid grid-cols-3 gap-2.5 mt-5">
+                <div
+                  className={`grid gap-2.5 mt-5 ${
+                    project.metrics.length >= 4 ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-3"
+                  }`}
+                >
                   {project.metrics.map((m) => (
                     <div
                       key={m.label}
@@ -302,7 +320,7 @@ export function ProjectsSection({
                       <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
                         {m.label}
                       </div>
-                      <div className="font-display text-sm sm:text-base font-semibold text-[var(--text-primary)] mt-0.5">
+                      <div className="font-display text-sm sm:text-base font-semibold text-[var(--text-primary)] mt-0.5 truncate">
                         {m.value}
                       </div>
                     </div>
@@ -310,7 +328,7 @@ export function ProjectsSection({
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-1.5">
-                  {project.technologies.slice(0, 6).map((tech) => (
+                  {project.technologies.slice(0, 7).map((tech) => (
                     <span
                       key={tech}
                       className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-2.5 py-1 text-[11px] font-mono text-[var(--text-secondary)]"

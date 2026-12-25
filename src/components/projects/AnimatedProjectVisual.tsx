@@ -73,6 +73,62 @@ function AnimatedDiagram({ project }: { project: ProjectItem }) {
 
       {/* Domain-specific animated visual center */}
       <div className="relative z-10 flex-1 flex items-center justify-center my-2">
+        {project.visualTheme === "inspectiq" && (
+          <div className="w-full grid grid-cols-12 gap-2.5 items-center">
+            <div className="col-span-6 rounded-xl border border-cyan-400/35 bg-cyan-500/8 p-3 space-y-2">
+              <div className="text-[10px] font-mono text-cyan-300">C1–C5 MULTI-VIEW</div>
+              <div className="text-xs font-display font-semibold text-white">
+                YOLO11s + WideResNet50-2
+              </div>
+              <div className="text-[10px] font-mono text-slate-300">
+                13-Tool LangGraph Agent
+              </div>
+            </div>
+            <div className="col-span-6 space-y-1.5">
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">AUROC</span>
+                <span className="text-cyan-300 font-semibold">96.17%</span>
+              </div>
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">Recall</span>
+                <span className="text-violet-300 font-semibold">97.22%</span>
+              </div>
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">CPU</span>
+                <span className="text-amber-300 font-semibold">~677 ms</span>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {project.visualTheme === "marketmind" && (
+          <div className="w-full grid grid-cols-12 gap-2.5 items-center">
+            <div className="col-span-6 rounded-xl border border-emerald-400/35 bg-emerald-500/8 p-3 space-y-2">
+              <div className="text-[10px] font-mono text-emerald-300">12-ROLE STATEGRAPH</div>
+              <div className="text-xs font-display font-semibold text-white">
+                Qdrant RRF + NetworkX KG
+              </div>
+              <div className="text-[10px] font-mono text-slate-300">
+                SSE 16-View Platform
+              </div>
+            </div>
+            <div className="col-span-6 space-y-1.5">
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">Sentiment F1</span>
+                <span className="text-emerald-300 font-semibold">0.9492</span>
+              </div>
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">Benchmarks</span>
+                <span className="text-cyan-300 font-semibold">6 Archs</span>
+              </div>
+              <div className="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 flex justify-between text-[10px] font-mono">
+                <span className="text-slate-300">Peak RAM</span>
+                <span className="text-amber-300 font-semibold">935.6 MiB</span>
+              </div>
+            </div>
+          </div>
+        )}
+
         {project.visualTheme === "medical" && (
           <div className="w-full grid grid-cols-12 gap-3 items-center">
             <div className="col-span-5 flex items-center justify-center">

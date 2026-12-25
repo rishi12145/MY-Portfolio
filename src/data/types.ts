@@ -114,7 +114,8 @@ export interface ProjectItem {
   secondaryGithubUrl?: { label: string; url: string };
   liveUrl?: string;
   accentColor: string;
-  visualTheme: "insar" | "medical" | "forensics" | "splicing" | "campus" | "trading" | "booking" | "ddr5" | "typing" | "ai5g" | "airbnb" | "rental";
+  caseStudyKey?: "inspectiq" | "marketmind";
+  visualTheme: "inspectiq" | "marketmind" | "insar" | "medical" | "forensics" | "splicing" | "campus" | "trading" | "booking" | "ddr5" | "typing" | "ai5g" | "airbnb" | "rental";
 }
 
 export interface SkillGroup {
